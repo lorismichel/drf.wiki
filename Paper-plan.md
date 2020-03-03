@@ -7,7 +7,7 @@
   * difficult to implement for some target distributions - every application needs reimplementation of splitcrit
 * Gini splitting papers: ?
 * Many competitors for different applications, many of which make strong assumptions
-  * Heterogeneous regression: DML, 
+  * Heterogeneous regression: DML, Xlearner, GRF
 
 
 # Method description
