@@ -38,7 +38,7 @@
 * locally our splitting criterion locally is close to "split such that the resulting distribution estimate is closest to the truth" - similarly as in GRF 
 
 
-# Conditional distribution estimation
+# Conditional distribution estimation (Unsupervised case)
 ## Copula examples
 * investigate if it is better to first estimate the marginals and then use mrf on transformed data
 
@@ -76,6 +76,7 @@
 * example where it is better not to split only on the variable which affects the target, but on all
 * sinusoidal effect simulated data
 * smoking dataset?
+* multivariate outcome? multivariate treatments? Continuous vs binary treatments and outcomes.
 ## Fairness application: wage dataset
 ## Causal effect estimation
 
