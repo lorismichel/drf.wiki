@@ -1,4 +1,5 @@
 What needs to be implemented?
+* Fix the initial weights feature, with which we can downweight some observations. Those weights should change subsampling probability for each observation.
 * Having predict convert newdata automatically to right format if we pass just one row of df which is then converted to vector
 * Handling the factor variables
   * convert to indicators only inside the package, so predict and train should be able to do it themselves
