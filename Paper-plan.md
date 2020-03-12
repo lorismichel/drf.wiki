@@ -86,29 +86,3 @@
 ## ETFs
 * optimal portfolio
 * expected shortfall change in time
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-# Package
-What needs to be implemented?
-* Having predict convert newdata automatically to right format if we pass just one row of df which is then converted to vector
-* Handling the factor variables
-  * convert to indicators only inside the package, so predict and train should be able to do it themselves
-  * aggregate variable importance across different levels
-  * think about 10% rule in the context when some levels are quite rare: do we want to split on them?
-* Accept dataframes as X and Y and not just matrices and keep the names of the columns for the variable importance etc
-* Think whether the variable importance makes sense statistically
-* Check if the code can be parallelized well
-* Set the default parameters to fourier with 3 features without node scaling
-* Make the package work on Windows
-* Prepare the package so that one does not need to compile it with C++ compiler
-* Clean up all the unnecessary Wager stuff
-
-Optional stuff
-* Implement other kernels for fourier
-* Make it modular to enable user to just write some two sample test which will be called in mrf
-  * make it available to do from R and not C++
-  * have option to do initialization
-* Make a library of some functions to be called after training mrf
-  * prediction regions
-  * conditional pairs plot
-* Make some wrappers that use mrf for some special cases like the causal forest
