@@ -16,7 +16,7 @@ Things to check and to fix
 * Clean up all the unnecessary Wager stuff
 
 Optional stuff
-* Implement other kernels for fourier
+* Implement other kernels for fourier (than the Gaussian one).
 * Make it modular to enable user to just write some two sample test which will be called in mrf
   * make it available to do from R and not C++
   * have option to do initialization
