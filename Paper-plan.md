@@ -26,12 +26,16 @@
 
 ## What do we do afterwards?
 * Get weights which estimate the conditional distribution
+* Use the air data for visualization 
+  * how the different training sites are weighted (PM2.5 and PM10 could be most interesting)
+  * how the estimated conditional distribution looks like for two test sites(O3 and NO2 could be interesting) -> do weighted 2d density
 * Use weights to estimate the target quantity
+  * do curly F and P hat figure
   * we can either directly integrate weights in the estimating the target or first resample according to those weights
 * list possible target quantities that we can estimate
-  * target need not be some number
+  * target need not be some expected functional of the data, e.g. correlation or independence measure
   * can fit some parametric model (semiparametric estimation)
-
+  * here refer to the applications below
 
 # Theory
 * with infinite data we are consistent
