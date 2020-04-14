@@ -5,6 +5,7 @@ What needs to be implemented?
   * convert to indicators only inside the package, so predict and train should be able to do it themselves
   * aggregate variable importance across different levels
   * think about 10% rule in the context when some levels are quite rare: do we want to split on them?
+  * implement wager's dimensionality reduction for the factor variables?
 * Accept dataframes as X and Y and not just matrices and keep the names of the columns for the variable importance etc
 * Set the default parameters to fourier with 3? features without node scaling
 * Have the code print the progress bar as it builds the trees
