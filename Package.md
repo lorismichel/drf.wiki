@@ -27,3 +27,4 @@ Optional stuff
   * conditional pairs plot
 * Make some wrappers that use mrf for some special cases like the causal forest
 * Check whether this fastfood approximation makes sense for the case d >> p. This case might be useful in some applications.
+* missing data support
