@@ -6,6 +6,8 @@ What needs to be implemented?
   * aggregate variable importance across different levels
   * think about 10% rule in the context when some levels are quite rare: do we want to split on them?
   * implement wager's dimensionality reduction for the factor variables?
+  * for one hot encoding be careful that binary variables have equivalent levels, so we can keep just one
+  * be careful that the probability of being chosen in the mtry increases with the number of levels in the current form
 * Accept dataframes as X and Y and not just matrices and keep the names of the columns for the variable importance etc
 * Set the default parameters to fourier with 3? features without node scaling
 * Have the code print the progress bar as it builds the trees
