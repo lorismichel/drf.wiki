@@ -11,6 +11,7 @@ What needs to be implemented?
 * Accept dataframes as X and Y and not just matrices and keep the names of the columns for the variable importance etc
 * Set the default parameters to fourier with 3? features without node scaling
 * Have the code print the progress bar as it builds the trees
+* Add option to have local centering first, i.e. fitting the marginal means and then taking residuals
 
 Things to check and to fix
 * Think whether the variable importance makes sense statistically
