@@ -10,7 +10,6 @@ What needs to be implemented?
 Things to check and to fix
 * Use better measure of variable importance
 * Check code parallelization
-* Make the package work on Windows
 * Handling the factor variables
   * aggregate variable importance across different levels
   * think about 10% rule in the context when some levels are quite rare: do we want to split on them?
