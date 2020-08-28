@@ -1,3 +1,41 @@
+# Simulations to add
+* Heterogeneous regression
+  * regression of Y on W, but heterogeneous depending on X
+  * several options: X can change the distribution of W, X can change how W affects Y, X can change Y directly (or any combination of those 3)
+    * In GRF if X changes distributions of Y and W simultaneously it is called confounding
+  * Two targets
+    * for a given X=x, find the regression fit E[Y|W=w, X=x] (like we did with the birth data)
+    * Find the causal effect: E[Y|do(W=w)] = integral E[Y|W=w, X=x] P(X=x)
+  * Competitors
+    * GRF - for some parametric fit, but which satisfies their optimizing equation (they have linear regression Y~W example in their paper)
+    * Double Machine Learning - for linear regression Y~W and X can shift only the means of Y and W.
+    * Regress Y~W+X and then substitute X=x? (this seems to be very wrong if X affects W)
+
+* Univariate distributions
+  * Competitors
+     * GRF, QRF, Transformation forests, knn
+  * Tasks
+     * Estimate mean -> Can use any regression methods such as neural nets
+        * Can do weird stuff like estimate the conditional distribution Y|X first and then compare different mean functionals E[f(Y)|X] and we can compare the methods which estimate Y|X (this is similar to our table in the paper) or you can estimate the mean per functional by running regression f(Y)~X and try to be close
+     * Estimate some quantile -> QRF, GRF, there is some shit which assumes the quantile function Q_alpha(Y) is linear in X (maybe even works for only 1D X)
+     * Estimate CDF
+
+* Conditional correlation 
+  * Do we have any competitors for something as simple as that? knn?
+
+* Conditional independence
+  * There is bunch of conditional independence testing methods but I am not expert here, but would be great to compare
+  * Like generate many datasets (Y1, Y2, X) and then say if Y1 and Y2 (which can be even multivariate) are independent conditionally on X and see how many you got right (even though I do not know what threshold to take for our HSIC shit, maybe just do some other stuff of the form 'as we increase dependence, our measure gets larger much faster')
+
+
+
+
+
+
+
+
+
+
 # Introduction and Related work
 * Adaptive neighbourhood: relate to knn and local MLE
 * Conditional distribution estimation
